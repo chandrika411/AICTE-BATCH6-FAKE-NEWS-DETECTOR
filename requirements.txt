@@ -1,0 +1,18 @@
+requirements
+
+pip install pandas
+pip install numpy
+pip install pandas scikit-learn streamlit joblib 
+
+For Text Preprocessing (NLP)
+pip install nltk
+import nltk
+nltk.download('stopwords')
+
+Libraries for Machine Learning
+pip install scikit-learn
+
+Libraries for Deployment / Web Interface
+pip install gradio
+
+
